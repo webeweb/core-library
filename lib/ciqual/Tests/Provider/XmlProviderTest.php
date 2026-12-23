@@ -35,7 +35,7 @@ class XmlProviderTest extends AbstractTestCase {
     public function testExtractZip(): void {
 
         // Set the mocks.
-        $url  = "https://ciqual.anses.fr/cms/sites/default/files/inline-files/XML_2020_07_07.zip";
+        $url  = "https://github.com/webeweb/core-library/raw/refs/heads/master/lib/ciqual/Tests/Fixtures/ciqual.zip";
         $file = __DIR__ . "/../../../../var/ciqual.zip";
 
         XmlProvider::downloadZip($url, $file);
